@@ -17,15 +17,19 @@
       "action": { "type": "postback", "data": "action=switch_to_VITAMIX" }
     },
     {
-      "bounds": { "x": 0, "y": 852, "width": 833, "height": 834 },
+      "bounds": { "x": 0, "y": 630, "width": 2500, "height": 495 },
+      "action": { "type": "uri", "uri": "https://dglife.tw/pages/%E5%A4%A7%E5%AE%97%E6%8E%A1%E8%B3%BC?utm_source=line&utm_medium=rich_menu" }
+    },
+    {
+      "bounds": { "x": 0, "y": 1125, "width": 869, "height": 561 },
       "action": { "type": "postback", "data": "action=bp_categories" }
     },
     {
-      "bounds": { "x": 833, "y": 852, "width": 833, "height": 834 },
+      "bounds": { "x": 869, "y": 1125, "width": 751, "height": 561 },
       "action": { "type": "postback", "data": "action=current_offers" }
     },
     {
-      "bounds": { "x": 1666, "y": 852, "width": 834, "height": 834 },
+      "bounds": { "x": 1620, "y": 1125, "width": 880, "height": 561 },
       "action": { "type": "postback", "data": "action=why_choose_us" }
     }
   ]
