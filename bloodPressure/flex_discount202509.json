@@ -36,6 +36,28 @@
         ],
         "paddingAll": "0px"
       }
+    },
+    {
+      "type": "bubble",
+      "body": {
+        "type": "box",
+        "layout": "vertical",
+        "contents": [
+          {
+            "type": "image",
+            "url": "https://cdn.shopify.com/s/files/1/0204/3327/2854/files/Banner_v4_1000x1000_07924a21-21bb-4579-8608-8314556fd341.png?v=1797403198",
+            "size": "full",
+            "aspectMode": "cover",
+            "aspectRatio": "1:1",
+            "gravity": "center",
+            "action": {
+              "type": "uri",
+              "uri": "https://dglife.tw/pages/%E5%A4%A7%E5%AE%97%E6%8E%A1%E8%B3%BC?utm_source=line&utm_medium=rich_menu&utm_content=offer_card"
+            }
+          }
+        ],
+        "paddingAll": "0px"
+      }
     }
   ]
 }
